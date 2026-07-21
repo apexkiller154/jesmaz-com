@@ -4,7 +4,7 @@ export default defineAstroPaperConfig({
   site: {
     url: "https://ittech.jesmaz.com",
     title: "ITTech by Jesmaz",
-    description: "Microsoft 365, Entra ID, Intune, Security, PowerShell y Automatización.",
+    description: "Blog técnico sobre Microsoft 365, Entra ID, Intune, Security, PowerShell, IA y automatización.",
     author: "Jaume Esteve",
     profile: "https://www.linkedin.com/in/jaueestmar/",
     ogImage: "default-og.jpg",
@@ -28,10 +28,9 @@ export default defineAstroPaperConfig({
     search: "pagefind",
   },
   socials: [
-    { name: "github",   url: "https://github.com/satnaing/astro-paper" },
-    { name: "x",        url: "https://x.com/username" },
-    { name: "linkedin", url: "https://www.linkedin.com/in/username/" },
-    { name: "mail",     url: "mailto:yourmail@gmail.com" },
+    { name: "github",   url: "https://github.com/apexkiller154" },
+    { name: "linkedin", url: "https://www.linkedin.com/in/jaueestmar/" },
+    { name: "mail",     url: "mailto:jaume.esteve@raona.com" },
   ],
   shareLinks: [
     { name: "whatsapp", url: "https://wa.me/?text=" },

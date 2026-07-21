@@ -17,7 +17,6 @@ tags:
   - Security
   - Microsoft 365
 
-ogImage: /assets/images/conditional-access-cover.jpg
 ---
 
 ## Table of contents

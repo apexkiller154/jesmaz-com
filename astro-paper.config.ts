@@ -8,7 +8,7 @@ export default defineAstroPaperConfig({
     author: "Jaume Esteve",
     profile: "https://www.linkedin.com/in/jaueestmar/",
     ogImage: "default-og.jpg",
-    lang: "es",
+    lang: "en",
     timezone: "Europe/Madrid",
     dir: "ltr",
   },
@@ -24,7 +24,6 @@ export default defineAstroPaperConfig({
     showBackButton: true,
     editPost: {
       enabled: false,
-      url: "https://github.com/satnaing/astro-paper/edit/main/",
     },
     search: "pagefind",
   },

@@ -2,9 +2,9 @@ import { defineAstroPaperConfig } from "./src/types/config";
 
 export default defineAstroPaperConfig({
   site: {
-    url: "https://jesmaz.com",
-    title: "Jesmaz",
-    description: "Microsoft 365, Seguridad, Automatización e IA.",
+    url: "https://ittech.jesmaz.com",
+    title: "ITTech by Jesmaz",
+    description: "Microsoft 365, Entra ID, Intune, Security, PowerShell y Automatización.",
     author: "Jaume Esteve",
     profile: "https://www.linkedin.com/in/jaueestmar/",
     ogImage: "default-og.jpg",

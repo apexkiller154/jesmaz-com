@@ -27,88 +27,71 @@ const homePath = getRelativeLocaleUrl(locale, "");
 
 <Layout>
   <Header />
+
   <main
     id="main-content"
     data-layout="index"
     data-home-path={homePath}
     class="app-layout"
   >
-    
-<section id="hero" class="border-border border-b pt-8 pb-10">
-  <div class="max-w-4xl">
-    <span
-      class="text-accent border-accent/30 bg-accent/10 rounded-full border px-3 py-1 text-sm font-medium"
-    >
-      Microsoft 365 • Security • Automation
-    </span>
-
-    <h1 class="mt-6 text-5xl font-extrabold tracking-tight sm:text-6xl">
-      ITTech by Jesmaz
-    </h1>
-
-    <p class="text-muted-foreground mt-6 text-xl leading-relaxed">
-      Blog técnico especializado en Microsoft 365, Entra ID, Intune,
-      Conditional Access, PowerShell e Inteligencia Artificial aplicada a IT.
-    </p>
-
-    <p class="mt-4 text-lg leading-relaxed">
-      Experiencias reales, buenas prácticas de seguridad, arquitectura,
-      automatización y resolución de problemas en entornos Modern Workplace.
-    </p>
-
-    <div class="mt-8 flex flex-wrap gap-3">
-      <span class="rounded-lg border px-3 py-1 text-sm">
-        Entra ID
-      </span>
-
-      <span class="rounded-lg border px-3 py-1 text-sm">
-        Intune
-      </span>
-
-      <span class="rounded-lg border px-3 py-1 text-sm">
-        Conditional Access
-      </span>
-
-      <span class="rounded-lg border px-3 py-1 text-sm">
-        Microsoft 365
-      </span>
-
-      <span class="rounded-lg border px-3 py-1 text-sm">
-        Security
-      </span>
-
-      <span class="rounded-lg border px-3 py-1 text-sm">
-        PowerShell
-      </span>
-
-      <span class="rounded-lg border px-3 py-1 text-sm">
-        AI
-      </span>
-    </div>
-
-    <div class="mt-10 flex flex-wrap gap-4">
-      <a
-        href="/posts"
-        class="bg-accent text-accent-foreground rounded-lg px-5 py-3 font-medium transition hover:opacity-90"
-      >
-        Ver artículos
-      </a>
-
-      <a>
-        href="/about"
+    <section id="hero" class="border-border border-b pt-8 pb-10">
+      <div class="max-w-4xl">
+        <span
+          class="text-accent border-accent/30 bg-accent/10 rounded-full border px-3 py-1 text-sm font-medium"
         >
-    </div>
+          Microsoft 365 • Security • Automation
+        </span>
 
-    {
-      socials.length > 0 && (
-        <div class="mt-8">
-          <Socials />
+        <h1 class="mt-6 text-5xl font-extrabold tracking-tight sm:text-6xl">
+          ITTech by Jesmaz
+        </h1>
+
+        <p class="text-muted-foreground mt-6 text-xl leading-relaxed">
+          Blog técnico especializado en Microsoft 365, Entra ID, Intune,
+          Conditional Access, PowerShell e Inteligencia Artificial aplicada a IT.
+        </p>
+
+        <p class="mt-4 text-lg leading-relaxed">
+          Experiencias reales, buenas prácticas de seguridad, arquitectura,
+          automatización y resolución de problemas en entornos Modern Workplace.
+        </p>
+
+        <div class="mt-8 flex flex-wrap gap-3">
+          <span class="rounded-lg border px-3 py-1 text-sm">Entra ID</span>
+          <span class="rounded-lg border px-3 py-1 text-sm">Intune</span>
+          <span class="rounded-lg border px-3 py-1 text-sm">
+            Conditional Access
+          </span>
+          <span class="rounded-lg border px-3 py-1 text-sm">
+            Microsoft 365
+          </span>
+          <span class="rounded-lg border px-3 py-1 text-sm">Security</span>
+          <span class="rounded-lg border px-3 py-1 text-sm">PowerShell</span>
+          <span class="rounded-lg border px-3 py-1 text-sm">AI</span>
         </div>
-      )
-    }
-  </div>
-</section>
 
+        <div class="mt-10 flex flex-wrap gap-4">
+          <a
+            href="/posts"
+            class="bg-accent text-accent-foreground rounded-lg px-5 py-3 font-medium transition hover:opacity-90"
+          >
+            Ver artículos
+          </a>
+
+          /about
+            Sobre mí
+          </a>
+        </div>
+
+        {
+          socials.length > 0 && (
+            <div class="mt-8">
+              <Socials />
+            </div>
+          )
+        }
+      </div>
+    </section>
 
     {
       featuredPosts.length > 0 && (
@@ -122,6 +105,7 @@ const homePath = getRelativeLocaleUrl(locale, "");
           <h2 class="text-2xl font-semibold tracking-wide">
             {t.home.featured}
           </h2>
+
           <ul>
             {featuredPosts.map(data => (
               <Card variant="h3" {...data} />
@@ -137,6 +121,7 @@ const homePath = getRelativeLocaleUrl(locale, "");
           <h2 class="text-2xl font-semibold tracking-wide">
             {t.home.recentPosts}
           </h2>
+
           <ul>
             {recentPosts.slice(0, postsConfig.perIndex).map(data => (
               <Card variant="h3" {...data} />
@@ -147,20 +132,24 @@ const homePath = getRelativeLocaleUrl(locale, "");
     }
 
     <div class="my-8 text-center">
-      <LinkButton href={getRelativeLocaleUrl(locale, "posts")}>
-        {t.home.allPosts}
+      <LinkButton href={getRelativeLocaleUrl(home.allPosts}
         <IconArrowRight class="inline-block rtl:-rotate-180" />
-      </LinkButton>
+     </LinkButton>
     </div>
+
   </main>
+
   <Footer />
 </Layout>
 
 <script>
   document.addEventListener("astro:page-load", () => {
-    const indexLayout = (document.querySelector("#main-content") as HTMLElement)
-      ?.dataset;
+    const indexLayout = (
+      document.querySelector("#main-content") as HTMLElement
+    )?.dataset;
+
     const baseRoot = import.meta.env.BASE_URL.replace(/\/?$/, "/");
+
     if (indexLayout?.layout) {
       sessionStorage.setItem("backUrl", indexLayout.homePath ?? baseRoot);
     }

@@ -5,7 +5,7 @@ description: Errores habituales que provocan bloqueos inesperados, brechas de se
 
 author: Jaume Esteve
 
-pubDatetime: 2026-07-21T19:30:00Z
+pubDatetime: 2026-07-21T17:30:00Z
 
 featured: true
 
